@@ -25,9 +25,9 @@ $(function () {
     //////////////////////////////////
     // ONLY CHANGE BELOW THIS POINT //
     //////////////////////////////////
-
+   createPlatform(500,300,200,20)
     // TODO 1 - Enable the Grid
-    // toggleGrid();
+    // toggleGrid();.xx
 
 
     // TODO 2 - Create Platforms
